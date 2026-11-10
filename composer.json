@@ -1,0 +1,22 @@
+{
+  "name": "ender/session-redis",
+  "description": "Optional Redis-backed multi-host sessions with atomic CAS and revocation.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/session": "^0.1",
+    "ender/redis-client": "^0.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\Bridge\\RedisSession\\": ""
+    }
+  },
+  "authors": [
+    {
+      "name": "Damien James Ramon",
+      "email": "kizuna@galactic-shrine.com"
+    }
+  ]
+}
