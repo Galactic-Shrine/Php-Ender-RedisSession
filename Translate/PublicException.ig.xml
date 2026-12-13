@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Ụbọchị a na-ekwu.</text>
+  <text key="ender.session.identifier_invalid">The session identifier bụ na-anọgide.</text>
+  <text key="ender.session.storage_response_invalid">The session storage operations na-agba ọsọ ọsọ.</text>
+  <text key="ender.session.update_requires_revision">The session update requires a review.</text>
+</translations>

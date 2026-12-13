@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Сёння сеанс заканчваецца.</text>
+  <text key="ender.session.identifier_invalid">Аналіз сеанса невызначаны.</text>
+  <text key="ender.session.storage_prefix_invalid">Заявы і абмоўкі пра абмежаванне адказнасці не працуюць.</text>
+  <text key="ender.session.storage_response_invalid">Праведзеная праверка паказала, што ўстанова не працуе ўжо некалькі месяцаў.</text>
+  <text key="ender.session.update_requires_revision">Актуальнасць сеанса патрабуе перагляду.</text>
+</translations>

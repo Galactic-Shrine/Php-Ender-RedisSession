@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">سیشن ختم ہو گیا ہے.</text>
+  <text key="ender.session.identifier_invalid">سیشن شناخت کنندہ نامناسب ہے.</text>
+  <text key="ender.session.storage_prefix_invalid">سیشن محفوظ پرو فا ئل نا اهل ہے</text>
+  <text key="ender.session.storage_response_invalid">سیشن اسٹور آپریشن مکمل نہیں ہو سکا۔</text>
+  <text key="ender.session.update_requires_revision">سیشن اپ لوڈ کی ضرورت ہے.</text>
+</translations>

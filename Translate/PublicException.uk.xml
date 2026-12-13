@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Сесія розширилася.</text>
+  <text key="ender.session.identifier_invalid">Ідентифікатор сеансу недійсний.</text>
+  <text key="ender.session.storage_prefix_invalid">Конфігурація зберігання сеансу недійсна.</text>
+  <text key="ender.session.storage_response_invalid">Операція зберігання сеансу не може бути завершена.</text>
+  <text key="ender.session.update_requires_revision">Оновлення сеансу вимагає ревізії.</text>
+</translations>

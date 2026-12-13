@@ -1,0 +1,5 @@
+ender.session.expired: "රැස්වීම අවසන් වී ඇත."
+ender.session.identifier_invalid: "රැස්වීමේ අංකය අසාර්ථකයි."
+ender.session.storage_prefix_invalid: "Session Storage Configuration එක අසාර්ථකයි."
+ender.session.storage_response_invalid: "session storage ක් රියාකාරීත්වය සම්පූර්ණ කළ නොහැකි විය."
+ender.session.update_requires_revision: "සමුළුවේ සමුළුවේ සමුළුවේ සමුළුවේ සමුළුවේ සමුළුවේ සමුළුවේ සමුළුවේ සමුළුවේ සමුළුවේ."

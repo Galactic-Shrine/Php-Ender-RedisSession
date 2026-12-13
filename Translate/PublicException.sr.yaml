@@ -1,0 +1,5 @@
+ender.session.expired: "Састанак је истекао."
+ender.session.identifier_invalid: "Идентификатор сесије је невалидан."
+ender.session.storage_prefix_invalid: "Конфигурација складиштења сесије је немогућа."
+ender.session.storage_response_invalid: "Операција за складиштење сесије није могла бити завршена."
+ender.session.update_requires_revision: "Ажурирање сесије захтева ревизију."

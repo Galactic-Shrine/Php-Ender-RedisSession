@@ -1,0 +1,5 @@
+ender.session.expired: "وقد انتهت الدورة."
+ender.session.identifier_invalid: "ومُحدِّد الجلسة غير صحيح."
+ender.session.storage_prefix_invalid: "إعدادات تخزين الجلسة غير صالحة."
+ender.session.storage_response_invalid: "ولا يمكن إكمال عملية تخزين الدورة."
+ender.session.update_requires_revision: "ويتطلب تحديث الدورة تنقيحاً."

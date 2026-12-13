@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">sesyon ya sesyon ya sesyon</text>
+  <text key="ender.session.identifier_invalid">sesisi ya sesisi ya sesisi ya sesisi ya sesisi ya sesisi.</text>
+  <text key="ender.session.storage_prefix_invalid">Moko ya moko ya moko ya moko ya moko ya moko ya moko.</text>
+  <text key="ender.session.storage_response_invalid">Sesi ya makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot na makolinhot</text>
+  <text key="ender.session.update_requires_revision">Sesi Update na-tango na-tango na-tango.</text>
+</translations>

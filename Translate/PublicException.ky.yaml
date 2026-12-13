@@ -1,0 +1,5 @@
+ender.session.expired: "Сессиянын мөөнөтү аяктады."
+ender.session.identifier_invalid: "Сессиянын идентификатору жараксыз."
+ender.session.storage_prefix_invalid: "Сеансты сактоо конфигурациясы жараксыз."
+ender.session.storage_response_invalid: "Сеансты сактоо операциясы аягына чыга алган жок."
+ender.session.update_requires_revision: "Сессиянын жаңыртылышы кайра карап чыгууну талап кылат."

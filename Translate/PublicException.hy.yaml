@@ -1,0 +1,5 @@
+ender.session.expired: "Կրթությունը ավարտվել է."
+ender.session.identifier_invalid: "Հիմնական հոդված՝ Հանդիպման ID-ը անպայման է։"
+ender.session.storage_prefix_invalid: "Հիմնական հոդված՝ Հաղթանակի սենյակը սխալ է։"
+ender.session.storage_response_invalid: "Աշխատանքային հեղափոխության գործունեությունը չի կարողացել ավարտվել։"
+ender.session.update_requires_revision: "Հիմնական հոդված՝ Հաղթանակը անհրաժեշտ է վերականգնվել։"

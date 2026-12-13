@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Die Sitzung ist abgelaufen.</text>
+  <text key="ender.session.identifier_invalid">Der Session Identifier ist ungültig.</text>
+  <text key="ender.session.storage_prefix_invalid">Die Sitzungsspeicherkonfiguration ist ungültig.</text>
+  <text key="ender.session.storage_response_invalid">Der Sitzungsspeichervorgang konnte nicht abgeschlossen werden.</text>
+  <text key="ender.session.update_requires_revision">Die Sitzungsaktualisierung erfordert eine Überarbeitung.</text>
+</translations>

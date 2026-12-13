@@ -1,0 +1,5 @@
+ender.session.expired: "Seanss on lõppenud."
+ender.session.identifier_invalid: "Seansi identifikaator on vigane."
+ender.session.storage_prefix_invalid: "Seansi salvestamise seadistus on vigane."
+ender.session.storage_response_invalid: "Seansi salvestamise operatsioon ei olnud võimalik lõpule viia."
+ender.session.update_requires_revision: "Sessiooni värskendus nõuab revideerimist."

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Buli Buli Buli Buli</text>
+  <text key="ender.session.identifier_invalid">Sisi ID-i ye ye ye ye ye.</text>
+  <text key="ender.session.storage_prefix_invalid">Sisi Sisi Sisi Sisi Sisi</text>
+  <text key="ender.session.storage_response_invalid">Operation ya sesyonu ilokula.</text>
+  <text key="ender.session.update_requires_revision">Sisi Update kulinganisi.</text>
+</translations>

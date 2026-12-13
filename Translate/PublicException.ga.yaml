@@ -1,0 +1,5 @@
+ender.session.expired: "Tá an seisiún imithe in éag."
+ender.session.identifier_invalid: "Tá aitheantóir an tseisiúin neamhbhailí."
+ender.session.storage_prefix_invalid: "Tá cumraíocht stórála an tseisiúin neamhbhailí."
+ender.session.storage_response_invalid: "Níorbh fhéidir an oibríocht stórála seisiúin a chríochnú."
+ender.session.update_requires_revision: "Ní mór athbhreithniú a dhéanamh ar nuashonrú na seisiún."

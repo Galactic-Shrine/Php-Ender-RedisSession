@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Nandritra izany fotoana izany, ny fivoriana dia nanomboka.</text>
+  <text key="ender.session.identifier_invalid">Ny fanehoan-kevitra momba ny fitsidihana dia tsy azo atao.</text>
+  <text key="ender.session.storage_prefix_invalid">Ny fametrahana ny fitehirizana session dia tsy azo atao.</text>
+  <text key="ender.session.storage_response_invalid">Tsy afaka ny fametrahana ny fametrahana ny fivoriana.</text>
+  <text key="ender.session.update_requires_revision">Ny fampahafantarana amin&#x27;ny fitsidihana dia mila fanavaozana.</text>
+</translations>

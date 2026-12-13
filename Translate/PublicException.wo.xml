@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Yii, yii, yii, yii</text>
+  <text key="ender.session.identifier_invalid">Sisi-identifier bi bi bi bi bi bi bi bi bi</text>
+  <text key="ender.session.storage_prefix_invalid">Saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag.</text>
+  <text key="ender.session.storage_response_invalid">Saag-saag-saag-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san-san</text>
+  <text key="ender.session.update_requires_revision">Session update, bi bi bi bi bi bi bi.</text>
+</translations>

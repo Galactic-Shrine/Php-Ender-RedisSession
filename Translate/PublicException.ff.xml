@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Mo, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.session.identifier_invalid">Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo...</text>
+  <text key="ender.session.storage_prefix_invalid">Mo, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.session.storage_response_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.session.update_requires_revision">Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo, Mo...</text>
+</translations>

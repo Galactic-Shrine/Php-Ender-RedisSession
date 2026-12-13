@@ -1,0 +1,5 @@
+ender.session.expired: "Sesiunea a expirat."
+ender.session.identifier_invalid: "Identificatorul sesiunii este invalid."
+ender.session.storage_prefix_invalid: "Configuraţia de stocare a sesiunii este invalidă."
+ender.session.storage_response_invalid: "Operaţiunea de stocare a sesiunii nu a putut fi finalizată."
+ender.session.update_requires_revision: "Actualizarea sesiunii necesită o revizuire."

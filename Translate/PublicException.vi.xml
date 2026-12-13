@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Phiên họp đã hết hạn.</text>
+  <text key="ender.session.identifier_invalid">Bộ nhận diện phiên chạy không hợp lệ.</text>
+  <text key="ender.session.storage_prefix_invalid">Cấu hình lưu trữ phiên chạy không hợp lệ.</text>
+  <text key="ender.session.storage_response_invalid">Không thể hoàn tất thao tác lưu trữ phiên chạy.</text>
+  <text key="ender.session.update_requires_revision">Cập nhật phiên chạy cần thiết sửa đổi.</text>
+</translations>

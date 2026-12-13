@@ -1,0 +1,5 @@
+ender.session.expired: "Ukukhanyisa kwizikhanyisa."
+ender.session.identifier_invalid: "I-Identificator ye-Session ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator."
+ender.session.storage_prefix_invalid: "I-Session Storage Configuration ayikwazi."
+ender.session.storage_response_invalid: "I-Session Storage Operation ayikwazi kuqala."
+ender.session.update_requires_revision: "Ukucaciswa kwe-session inikeza ukucaciswa."

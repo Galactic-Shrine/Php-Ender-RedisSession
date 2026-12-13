@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Sesi ini telah berakhir.</text>
+  <text key="ender.session.identifier_invalid">Pengenal sesi tak valid.</text>
+  <text key="ender.session.storage_prefix_invalid">Konfigurasi penyimpanan sesi tidak valid.</text>
+  <text key="ender.session.storage_response_invalid">Operasi penyimpanan sesi tidak dapat diselesaikan.</text>
+  <text key="ender.session.update_requires_revision">Pemutakhiran sesi memerlukan suatu revisi.</text>
+</translations>

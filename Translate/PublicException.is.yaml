@@ -1,0 +1,5 @@
+ender.session.expired: "Sessionin er búinn að hætta."
+ender.session.identifier_invalid: "Síðasta samningarnar er óþekkt."
+ender.session.storage_prefix_invalid: "Síðasta uppsetningu er óþægilegt."
+ender.session.storage_response_invalid: "Síðasta uppsetningu gæti ekki verið lokið."
+ender.session.update_requires_revision: "Upplýsingar um aðstæður þurfa endurskoðun."

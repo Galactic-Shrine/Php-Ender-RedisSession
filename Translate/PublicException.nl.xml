@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">De sessie is afgelopen.</text>
+  <text key="ender.session.identifier_invalid">De sessie-identificatie is ongeldig.</text>
+  <text key="ender.session.storage_prefix_invalid">De opslagconfiguratie van de sessie is ongeldig.</text>
+  <text key="ender.session.storage_response_invalid">De sessie-opslagbewerking kon niet worden voltooid.</text>
+  <text key="ender.session.update_requires_revision">De sessie-update vereist een herziening.</text>
+</translations>

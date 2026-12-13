@@ -1,0 +1,6 @@
+{
+  "ender.session.expired": "Ụbọchị a na-ekwu.",
+  "ender.session.identifier_invalid": "The session identifier bụ na-anọgide.",
+  "ender.session.storage_response_invalid": "The session storage operations na-agba ọsọ ọsọ.",
+  "ender.session.update_requires_revision": "The session update requires a review."
+}

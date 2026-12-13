@@ -1,0 +1,5 @@
+ender.session.expired: "Ang session mao ang tibuok."
+ender.session.identifier_invalid: "Ang session identifier mao ang invalid."
+ender.session.storage_prefix_invalid: "Ang configuration sa session sa storage mao ang invalid."
+ender.session.storage_response_invalid: "Ang operasyon sa session sa storage mao ang wala sa pagpanag."
+ender.session.update_requires_revision: "Ang update sa session mao ang kinahanglan nga ang revision."

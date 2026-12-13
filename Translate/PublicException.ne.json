@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "बैठक समाप्त भएको छ ।",
+  "ender.session.identifier_invalid": "बैठकको पहचान अभाव छ ।",
+  "ender.session.storage_prefix_invalid": "सत्र भंडारण संकलन अभाव छ ।",
+  "ender.session.storage_response_invalid": "सत्र भंडारण कार्य पूरा हुन सकेको छैन ।",
+  "ender.session.update_requires_revision": "बैठकको अद्यतन र संशोधन आवश्यक छ ।"
+}

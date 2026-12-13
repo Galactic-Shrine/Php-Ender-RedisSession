@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">وقد انتهت الدورة.</text>
+  <text key="ender.session.identifier_invalid">ومُحدِّد الجلسة غير صحيح.</text>
+  <text key="ender.session.storage_prefix_invalid">إعدادات تخزين الجلسة غير صالحة.</text>
+  <text key="ender.session.storage_response_invalid">ولا يمكن إكمال عملية تخزين الدورة.</text>
+  <text key="ender.session.update_requires_revision">ويتطلب تحديث الدورة تنقيحاً.</text>
+</translations>

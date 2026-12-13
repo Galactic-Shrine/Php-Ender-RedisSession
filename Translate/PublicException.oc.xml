@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">La sessió s’acabèt.</text>
+  <text key="ender.session.identifier_invalid">L&#x27;identificator de la session es invalida.</text>
+  <text key="ender.session.storage_prefix_invalid">La configuracion de l&#x27;emmagatzematge de la session es invalida.</text>
+  <text key="ender.session.storage_response_invalid">L&#x27;operacion d&#x27;emmagatzematge de la session es pas completada.</text>
+  <text key="ender.session.update_requires_revision">L&#x27;actualitat de la session requere una revisió.</text>
+</translations>

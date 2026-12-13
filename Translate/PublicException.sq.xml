@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Seanca ka skaduar.</text>
+  <text key="ender.session.identifier_invalid">Identifikimi është i pavlefshëm.</text>
+  <text key="ender.session.storage_prefix_invalid">Konfigurimi i ruajtjes së seancës është i pavlefshëm.</text>
+  <text key="ender.session.storage_response_invalid">Operacioni i ruajtjes së seancës nuk mund të kryhet.</text>
+  <text key="ender.session.update_requires_revision">Rifreskorja e seancës kërkon një rishikim.</text>
+</translations>

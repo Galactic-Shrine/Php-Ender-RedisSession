@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "सत्र समाप्त हो गया है।",
+  "ender.session.identifier_invalid": "सत्र पहचानकर्ता अमान्य है।",
+  "ender.session.storage_prefix_invalid": "सत्र भंडारण विन्यास अमान्य है।",
+  "ender.session.storage_response_invalid": "सत्र भंडारण संचालन पूरा नहीं किया जा सकता है।",
+  "ender.session.update_requires_revision": "सत्र अद्यतन एक संशोधन की आवश्यकता है।"
+}

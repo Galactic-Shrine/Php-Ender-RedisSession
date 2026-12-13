@@ -1,0 +1,5 @@
+ender.session.expired: "La sesión terminó."
+ender.session.identifier_invalid: "L'identificador de la sesión ye invalida."
+ender.session.storage_prefix_invalid: "La configuración de almacenamientu de sesiones ye invalida."
+ender.session.storage_response_invalid: "La operación de almacenamientu de sesiones nun pudo ser completada."
+ender.session.update_requires_revision: "La actualización de la sesión requieren una revisión."

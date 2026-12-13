@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Сессия закончилась.</text>
+  <text key="ender.session.identifier_invalid">Идентификатор сеанса недействителен.</text>
+  <text key="ender.session.storage_prefix_invalid">Конфигурация хранилища сеанса недействительна.</text>
+  <text key="ender.session.storage_response_invalid">Операция по хранению сеанса не могла быть завершена.</text>
+  <text key="ender.session.update_requires_revision">Обновление сессии требует пересмотра.</text>
+</translations>

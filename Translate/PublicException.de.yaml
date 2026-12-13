@@ -1,0 +1,5 @@
+ender.session.expired: "Die Sitzung ist abgelaufen."
+ender.session.identifier_invalid: "Der Session Identifier ist ungültig."
+ender.session.storage_prefix_invalid: "Die Sitzungsspeicherkonfiguration ist ungültig."
+ender.session.storage_response_invalid: "Der Sitzungsspeichervorgang konnte nicht abgeschlossen werden."
+ender.session.update_requires_revision: "Die Sitzungsaktualisierung erfordert eine Überarbeitung."

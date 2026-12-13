@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">세션이 만료되었습니다.</text>
+  <text key="ender.session.identifier_invalid">세션 식별자는 유효하지 않습니다.</text>
+  <text key="ender.session.storage_prefix_invalid">세션 저장 구성은 유효하지 않습니다.</text>
+  <text key="ender.session.storage_response_invalid">세션 저장 작업이 완료 될 수 없습니다.</text>
+  <text key="ender.session.update_requires_revision">세션 업데이트는 개정이 필요합니다.</text>
+</translations>

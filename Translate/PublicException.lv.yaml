@@ -1,0 +1,5 @@
+ender.session.expired: "Sesijas termiņš ir beidzies."
+ender.session.identifier_invalid: "Sesijas identifikators nav derīgs."
+ender.session.storage_prefix_invalid: "Sesijas glabāšanas konfigurācija nav derīga."
+ender.session.storage_response_invalid: "Neizdevās pabeigt sesijas glabāšanas operāciju."
+ender.session.update_requires_revision: "Sesijas atjaunināšanai nepieciešama pārskatīšana."

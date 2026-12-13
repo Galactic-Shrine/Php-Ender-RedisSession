@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Sessionin er búinn að hætta.</text>
+  <text key="ender.session.identifier_invalid">Síðasta samningarnar er óþekkt.</text>
+  <text key="ender.session.storage_prefix_invalid">Síðasta uppsetningu er óþægilegt.</text>
+  <text key="ender.session.storage_response_invalid">Síðasta uppsetningu gæti ekki verið lokið.</text>
+  <text key="ender.session.update_requires_revision">Upplýsingar um aðstæður þurfa endurskoðun.</text>
+</translations>

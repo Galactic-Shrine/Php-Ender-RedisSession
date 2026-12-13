@@ -1,0 +1,5 @@
+ender.session.expired: "Mkutano ulikuwa umekwisha."
+ender.session.identifier_invalid: "Kitambulisho cha kikao ni batili."
+ender.session.storage_prefix_invalid: "Utaratibu wa kuhifadhi chumba ni batili."
+ender.session.storage_response_invalid: "Operesheni ya uokoaji haikuweza kukamilika."
+ender.session.update_requires_revision: "Mabadiliko ya katiba yanahitaji marekebisho."

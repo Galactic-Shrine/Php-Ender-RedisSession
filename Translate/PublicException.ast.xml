@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">La sesión terminó.</text>
+  <text key="ender.session.identifier_invalid">L&#x27;identificador de la sesión ye invalida.</text>
+  <text key="ender.session.storage_prefix_invalid">La configuración de almacenamientu de sesiones ye invalida.</text>
+  <text key="ender.session.storage_response_invalid">La operación de almacenamientu de sesiones nun pudo ser completada.</text>
+  <text key="ender.session.update_requires_revision">La actualización de la sesión requieren una revisión.</text>
+</translations>

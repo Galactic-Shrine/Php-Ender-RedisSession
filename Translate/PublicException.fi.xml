@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Istunto on päättynyt.</text>
+  <text key="ender.session.identifier_invalid">Istunnon tunniste on virheellinen.</text>
+  <text key="ender.session.storage_prefix_invalid">Istunnon tallennusasetus on virheellinen.</text>
+  <text key="ender.session.storage_response_invalid">Istunnon tallennustoimintoa ei voitu suorittaa loppuun.</text>
+  <text key="ender.session.update_requires_revision">Istuntopäivitys vaatii tarkistusta.</text>
+</translations>

@@ -1,0 +1,5 @@
+ender.session.expired: "सत्र समाप्त झाले आहे."
+ender.session.identifier_invalid: "संस्थेची पहचान अयोग्य आहे."
+ender.session.storage_prefix_invalid: "सत्र भंडारण कॉन्फ़िगरेशन अयोग्य आहे."
+ender.session.storage_response_invalid: "सत्र भंडारण प्रक्रिया पूर्ण होऊ शकत नाही."
+ender.session.update_requires_revision: "सत्र अद्यतन करण्याची आवश्यकता आहे."

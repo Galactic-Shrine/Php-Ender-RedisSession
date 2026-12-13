@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Agbiruk iti session.</text>
+  <text key="ender.session.identifier_invalid">Agtawenak idi iti insiden ti insiden.</text>
+  <text key="ender.session.storage_prefix_invalid">Agtawenak idi iti konfiguración ti session storage.</text>
+  <text key="ender.session.storage_response_invalid">Ti operasion iti session storage ket saan a pagsasaritaan dagitoy.</text>
+  <text key="ender.session.update_requires_revision">Agbiruk iti update a session.</text>
+</translations>

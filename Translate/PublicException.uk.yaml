@@ -1,0 +1,5 @@
+ender.session.expired: "Сесія розширилася."
+ender.session.identifier_invalid: "Ідентифікатор сеансу недійсний."
+ender.session.storage_prefix_invalid: "Конфігурація зберігання сеансу недійсна."
+ender.session.storage_response_invalid: "Операція зберігання сеансу не може бути завершена."
+ender.session.update_requires_revision: "Оновлення сеансу вимагає ревізії."

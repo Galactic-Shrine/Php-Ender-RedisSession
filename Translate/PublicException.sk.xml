@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Zasadnutie skončilo.</text>
+  <text key="ender.session.identifier_invalid">Identifikátor sedenia je neplatný.</text>
+  <text key="ender.session.storage_prefix_invalid">Konfigurácia úložiska sedenia je neplatná.</text>
+  <text key="ender.session.storage_response_invalid">Operácia úložiska nemohla byť dokončená.</text>
+  <text key="ender.session.update_requires_revision">Aktualizácia sedenia si vyžaduje revíziu.</text>
+</translations>

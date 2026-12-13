@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">ಇದಕ್ಕೆ ಪ್ರತಿಕ್ರಿಯಿಸಿದರೆ, session expired.</text>
+  <text key="ender.session.identifier_invalid">ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಾಗಿದೆ.</text>
+  <text key="ender.session.storage_prefix_invalid">Session Storage Configuration ಇತ್ಯಾದಿ ಅನ್ವಯವಾಗುತ್ತದೆ.</text>
+  <text key="ender.session.storage_response_invalid">ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಅಧಿವೇಶನವನ್ನು ಪ್ರಾರಂಭಿಸುವುದಿಲ್ಲ.</text>
+  <text key="ender.session.update_requires_revision">Updated session: ಅಧ್ಯಯನಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಅಧ್ಯಯನಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ</text>
+</translations>

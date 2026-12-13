@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">El período de sesiones ha expirado.</text>
+  <text key="ender.session.identifier_invalid">El identificador de sesión es inválido.</text>
+  <text key="ender.session.storage_prefix_invalid">La configuración de almacenamiento de sesión es inválida.</text>
+  <text key="ender.session.storage_response_invalid">La operación de almacenamiento del período de sesiones no pudo completarse.</text>
+  <text key="ender.session.update_requires_revision">La actualización del período de sesiones requiere una revisión.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Shiinaha ayaa la soo xiriir.</text>
+  <text key="ender.session.identifier_invalid">Shiinaha oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan</text>
+  <text key="ender.session.storage_prefix_invalid">Qalabka ah oo ku saabsan Session waa inaal.</text>
+  <text key="ender.session.storage_response_invalid">Shiinaha ah oo ku saabsan Shiinaha ah oo ku saabsan Shiinaha ah oo ku saabsan Shiinaha ah.</text>
+  <text key="ender.session.update_requires_revision">Saarka uu uu uu uu uu uu uu uu uu uu uu uu.</text>
+</translations>

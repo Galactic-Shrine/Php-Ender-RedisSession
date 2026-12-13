@@ -1,0 +1,5 @@
+ender.session.expired: "İştirak sona ermişdir."
+ender.session.identifier_invalid: "İşıq simptomları qeyd edir."
+ender.session.storage_prefix_invalid: "İşıq saxlama konfiqurasiyası etibarlıdır."
+ender.session.storage_response_invalid: "İşıq saxlama əməliyyat tamamilə bilər."
+ender.session.update_requires_revision: "Sessiyası yeniləndirilməsi dəyişiklik edir."

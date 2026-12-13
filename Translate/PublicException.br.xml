@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">D&#x27;e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.session.identifier_invalid">D&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul-d&#x27;aul</text>
+  <text key="ender.session.storage_prefix_invalid">D&#x27;Argent, e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e.</text>
+  <text key="ender.session.storage_response_invalid">D&#x27;Argentina e&#x27;s not able to be completed.</text>
+  <text key="ender.session.update_requires_revision">D&#x27;aul e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e&#x27;m e</text>
+</translations>

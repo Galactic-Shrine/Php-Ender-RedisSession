@@ -1,0 +1,5 @@
+ender.session.expired: "Бүх сеанс дуусдаг."
+ender.session.identifier_invalid: "Энэ сеанс идентификатор ямар ч юм."
+ender.session.storage_prefix_invalid: "Сесийн хангах конфигурац нь ямар ч юм."
+ender.session.storage_response_invalid: "Сесийн хангах үйл ажиллагаа нь бүрэн байх болно."
+ender.session.update_requires_revision: "Сессийн шинэчлэл нь шинэчлэх хэрэгтэй."

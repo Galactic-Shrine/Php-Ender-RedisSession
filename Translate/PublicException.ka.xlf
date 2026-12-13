@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ka" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.session.expired" xml:space="preserve"><source>The session has expired.</source><target>შეხვედრა გაკეთებული იყო.</target></trans-unit>
+      <trans-unit id="ender.session.identifier_invalid" xml:space="preserve"><source>The session identifier is invalid.</source><target>საგარეო საქმეთა სამინისტრო - საგარეო საქმეთა სამინისტრო - საგარეო საქმეთა სამინისტრო - საგარეო საქმეთა სამინისტრო</target></trans-unit>
+      <trans-unit id="ender.session.storage_prefix_invalid" xml:space="preserve"><source>The session storage configuration is invalid.</source><target>Session Storage-ის ფუნქციონირება არასოდეს შეუძლია.</target></trans-unit>
+      <trans-unit id="ender.session.storage_response_invalid" xml:space="preserve"><source>The session storage operation could not be completed.</source><target>Session Storage არ შეგიძლიათ გააკეთოთ.</target></trans-unit>
+      <trans-unit id="ender.session.update_requires_revision" xml:space="preserve"><source>The session update requires a revision.</source><target>საპრეზიდენტო უნივერსიტეტის საპრეზიდენტო უნივერსიტეტის საპრეზიდენტო უნივერსიტეტის საპრეზიდენტო უნივერსიტეტის საპრეზიდენტო უნივერსიტეტის საპრეზიდენტო უნივერსიტეტის განცხადება.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

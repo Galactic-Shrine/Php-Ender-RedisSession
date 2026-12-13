@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Die sesie is uitgestel.</text>
+  <text key="ender.session.identifier_invalid">Die sesie identifier is onvoldoende.</text>
+  <text key="ender.session.storage_prefix_invalid">Die sesie-opslagkonfigurasie is onvoldoende.</text>
+  <text key="ender.session.storage_response_invalid">Die sesie-opslagoperasie kon nie voltooien nie.</text>
+  <text key="ender.session.update_requires_revision">Die sesie update vereis &#x27;n herziening.</text>
+</translations>

@@ -1,0 +1,5 @@
+ender.session.expired: "會議已過期。"
+ender.session.identifier_invalid: "會議認證不合法。"
+ender.session.storage_prefix_invalid: "會議儲存設定不合法。"
+ender.session.storage_response_invalid: "會話儲存操作無法完成。"
+ender.session.update_requires_revision: "第 二 章"

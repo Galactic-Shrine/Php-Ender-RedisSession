@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Ang sesyon ay natapos na.</text>
+  <text key="ender.session.identifier_invalid">Walang bisa ang sesyong identifier.</text>
+  <text key="ender.session.storage_prefix_invalid">Ang kaayusan sa pag - iimbak sa sesyon ay walang bisa.</text>
+  <text key="ender.session.storage_response_invalid">Hindi matapos ang operasyon ng pag - iimbak sa sesyon.</text>
+  <text key="ender.session.update_requires_revision">Ang sesyong update ay nangangailangan ng isang rebisyon.</text>
+</translations>

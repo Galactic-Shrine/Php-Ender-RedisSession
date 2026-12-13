@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">ਸਿਸਟਮ ਨੂੰ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਹੈ.</text>
+  <text key="ender.session.identifier_invalid">ਸਿਸਟਮ ਟਿੱਪਣੀ ਨਹੀ ਹੈ.</text>
+  <text key="ender.session.storage_prefix_invalid">Session Storage Configuration ਨਹੀ ਹੈ.</text>
+  <text key="ender.session.storage_response_invalid">ਸਿਸਟਮ ਦੀ ਸਟੋਰੇਜ਼ ਕਾਰਵਾਈ ਨੂੰ ਪੂਰਾ ਕਰਨ ਲਈ ਯੋਗ ਹੋ ਸਕਦਾ ਹੈ.</text>
+  <text key="ender.session.update_requires_revision">ਸਿਸਟਮ ਨੂੰ ਅੱਪਡੇਟ ਕਰਨ ਦੀ ਲੋੜ ਹੈ.</text>
+</translations>

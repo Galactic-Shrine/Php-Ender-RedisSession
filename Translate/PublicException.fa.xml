@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">جلسه منقضی شده است.</text>
+  <text key="ender.session.identifier_invalid">شناسه جلسه بی اعتبار است.</text>
+  <text key="ender.session.storage_prefix_invalid">تنظیمات ذخیره سازی جلسه بی اعتبار است.</text>
+  <text key="ender.session.storage_response_invalid">عملیات ذخیره سازی جلسه را نمی توان تکمیل کرد.</text>
+  <text key="ender.session.update_requires_revision">به روز رسانی جلسه نیاز به تجدید نظر دارد.</text>
+</translations>

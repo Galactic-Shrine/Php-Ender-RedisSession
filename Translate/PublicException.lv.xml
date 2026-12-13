@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Sesijas termiņš ir beidzies.</text>
+  <text key="ender.session.identifier_invalid">Sesijas identifikators nav derīgs.</text>
+  <text key="ender.session.storage_prefix_invalid">Sesijas glabāšanas konfigurācija nav derīga.</text>
+  <text key="ender.session.storage_response_invalid">Neizdevās pabeigt sesijas glabāšanas operāciju.</text>
+  <text key="ender.session.update_requires_revision">Sesijas atjaunināšanai nepieciešama pārskatīšana.</text>
+</translations>

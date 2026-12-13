@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">セッションが終了しました。</text>
+  <text key="ender.session.identifier_invalid">セッション識別子は無効です。</text>
+  <text key="ender.session.storage_prefix_invalid">セッションストレージの設定は無効です。</text>
+  <text key="ender.session.storage_response_invalid">セッションのストレージ操作は完了できませんでした。</text>
+  <text key="ender.session.update_requires_revision">セッションの更新にはリビジョンが必要です。</text>
+</translations>

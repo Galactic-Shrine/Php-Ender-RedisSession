@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Sesjonen er utløpt.",
+  "ender.session.identifier_invalid": "Øktidentifikatoren er ugyldig.",
+  "ender.session.storage_prefix_invalid": "Konfigurasjonen for øktlagring er ugyldig.",
+  "ender.session.storage_response_invalid": "Sesjonslagringsoperasjonen kunne ikke gjennomføres.",
+  "ender.session.update_requires_revision": "Øktoppdateringen krever en revisjon."
+}

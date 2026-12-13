@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">შეხვედრა გაკეთებული იყო.</text>
+  <text key="ender.session.identifier_invalid">საგარეო საქმეთა სამინისტრო - საგარეო საქმეთა სამინისტრო - საგარეო საქმეთა სამინისტრო - საგარეო საქმეთა სამინისტრო</text>
+  <text key="ender.session.storage_prefix_invalid">Session Storage-ის ფუნქციონირება არასოდეს შეუძლია.</text>
+  <text key="ender.session.storage_response_invalid">Session Storage არ შეგიძლიათ გააკეთოთ.</text>
+  <text key="ender.session.update_requires_revision">საპრეზიდენტო უნივერსიტეტის საპრეზიდენტო უნივერსიტეტის საპრეზიდენტო უნივერსიტეტის საპრეზიდენტო უნივერსიტეტის საპრეზიდენტო უნივერსიტეტის საპრეზიდენტო უნივერსიტეტის განცხადება.</text>
+</translations>

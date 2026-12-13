@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Tha sin dìreach lazy.</text>
+  <text key="ender.session.identifier_invalid">Tha sin dìreach lazy.</text>
+  <text key="ender.session.storage_prefix_invalid">Tha sin dìreach lazy.</text>
+  <text key="ender.session.storage_response_invalid">Tha sin dìreach lazy.</text>
+  <text key="ender.session.update_requires_revision">Tha an update a tha an revise.</text>
+</translations>

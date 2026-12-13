@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Сесията изтече.",
+  "ender.session.identifier_invalid": "Идентификационен код на сесията е невалиден.",
+  "ender.session.storage_prefix_invalid": "Конфигурацията за съхранение на сесията е невалидна.",
+  "ender.session.storage_response_invalid": "Операцията за съхранение на сесията не може да бъде завършена.",
+  "ender.session.update_requires_revision": "Обновяването на сесията изисква преразглеждане."
+}

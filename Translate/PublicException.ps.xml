@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">د جلسې به د انقضا رسیدم.</text>
+  <text key="ender.session.identifier_invalid">د جلسې د شناسایی کار غیر فعال دی.</text>
+  <text key="ender.session.storage_prefix_invalid">د سیشن د ذخیره کولو جوړښت غیرفعال دی.</text>
+  <text key="ender.session.storage_response_invalid">د سیشن ذخیره کولو عملیات کولای شي نه بشپړ شي.</text>
+  <text key="ender.session.update_requires_revision">د سیشن اپ ڈیٹ د تجدید لپاره اړتیا لري.</text>
+</translations>

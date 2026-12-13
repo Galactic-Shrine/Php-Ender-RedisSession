@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Сесијата е завршена.</text>
+  <text key="ender.session.identifier_invalid">Идентификаторот на сесијата е невалиден.</text>
+  <text key="ender.session.storage_prefix_invalid">Конфигурацијата за складирање на сесијата е невалидна.</text>
+  <text key="ender.session.storage_response_invalid">Операцијата за складирање на сесија не може да биде завршена.</text>
+  <text key="ender.session.update_requires_revision">Ажурирањето на сесијата бара ревизија.</text>
+</translations>

@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Sesyon a te fin.",
+  "ender.session.identifier_invalid": "Konteksyon an nan sesyon an se invalide.",
+  "ender.session.storage_prefix_invalid": "konfigirasyon an depo sesyon se invalide.",
+  "ender.session.storage_response_invalid": "Operasyon an depo se pa ka konplete.",
+  "ender.session.update_requires_revision": "Updates sesyon an bezwen yon revizyon."
+}

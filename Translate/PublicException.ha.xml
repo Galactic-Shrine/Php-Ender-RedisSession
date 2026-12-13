@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">The session ya ce.</text>
+  <text key="ender.session.identifier_invalid">The session identifier ne mai amfani.</text>
+  <text key="ender.session.storage_prefix_invalid">The session kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin.</text>
+  <text key="ender.session.storage_response_invalid">The session kayayyakin aiki ne ka iya sauke.</text>
+  <text key="ender.session.update_requires_revision">The session update yana da tsayawa.</text>
+</translations>

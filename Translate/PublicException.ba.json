@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Сессион был убытан.",
+  "ender.session.identifier_invalid": "Цитата килтереү индексы ағымдағы йылда.",
+  "ender.session.storage_prefix_invalid": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.session.storage_response_invalid": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (",
+  "ender.session.update_requires_revision": "Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда ("
+}

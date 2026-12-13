@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Бүх сеанс дуусдаг.</text>
+  <text key="ender.session.identifier_invalid">Энэ сеанс идентификатор ямар ч юм.</text>
+  <text key="ender.session.storage_prefix_invalid">Сесийн хангах конфигурац нь ямар ч юм.</text>
+  <text key="ender.session.storage_response_invalid">Сесийн хангах үйл ажиллагаа нь бүрэн байх болно.</text>
+  <text key="ender.session.update_requires_revision">Сессийн шинэчлэл нь шинэчлэх хэрэгтэй.</text>
+</translations>

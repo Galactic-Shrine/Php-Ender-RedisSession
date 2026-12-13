@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "د جلسې به د انقضا رسیدم.",
+  "ender.session.identifier_invalid": "د جلسې د شناسایی کار غیر فعال دی.",
+  "ender.session.storage_prefix_invalid": "د سیشن د ذخیره کولو جوړښت غیرفعال دی.",
+  "ender.session.storage_response_invalid": "د سیشن ذخیره کولو عملیات کولای شي نه بشپړ شي.",
+  "ender.session.update_requires_revision": "د سیشن اپ ڈیٹ د تجدید لپاره اړتیا لري."
+}

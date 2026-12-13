@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Ang sesyon ay natapos na.",
+  "ender.session.identifier_invalid": "Walang bisa ang sesyong identifier.",
+  "ender.session.storage_prefix_invalid": "Ang kaayusan sa pag - iimbak sa sesyon ay walang bisa.",
+  "ender.session.storage_response_invalid": "Hindi matapos ang operasyon ng pag - iimbak sa sesyon.",
+  "ender.session.update_requires_revision": "Ang sesyong update ay nangangailangan ng isang rebisyon."
+}

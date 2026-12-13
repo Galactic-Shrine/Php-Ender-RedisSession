@@ -1,0 +1,5 @@
+ender.session.expired: "Az ülés lejárt."
+ender.session.identifier_invalid: "A munkamenet azonosítója érvénytelen."
+ender.session.storage_prefix_invalid: "A munkamenet-tárolási konfiguráció érvénytelen."
+ender.session.storage_response_invalid: "A munkamenet-tárolási művelet nem fejeződött be."
+ender.session.update_requires_revision: "A munkamenet frissítéséhez felülvizsgálatra van szükség."

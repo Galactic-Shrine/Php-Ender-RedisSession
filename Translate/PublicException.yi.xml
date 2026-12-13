@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">די ישיבה איז א סיום.</text>
+  <text key="ender.session.identifier_invalid">דער ישיבה אינפֿאָרמאַציע איז אפקט.</text>
+  <text key="ender.session.storage_prefix_invalid">די ישיבת שמירה קונפליקט אין פוגע.</text>
+  <text key="ender.session.storage_response_invalid">אין די ישיבת שמירה עס יכול להיות מושלם.</text>
+  <text key="ender.session.update_requires_revision">די ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת ישיבת.</text>
+</translations>

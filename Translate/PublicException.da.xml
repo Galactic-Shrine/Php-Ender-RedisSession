@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Mødet er udløbet.</text>
+  <text key="ender.session.identifier_invalid">Sessionsidentifikationen er ugyldig.</text>
+  <text key="ender.session.storage_prefix_invalid">Opsætning af sessionsopbevaring er ugyldig.</text>
+  <text key="ender.session.storage_response_invalid">Sessionsopbevaring kunne ikke afsluttes.</text>
+  <text key="ender.session.update_requires_revision">Opdateringen af sessionen kræver en revision.</text>
+</translations>

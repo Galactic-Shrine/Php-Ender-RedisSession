@@ -1,0 +1,5 @@
+ender.session.expired: "Die sesie is uitgestel."
+ender.session.identifier_invalid: "Die sesie identifier is onvoldoende."
+ender.session.storage_prefix_invalid: "Die sesie-opslagkonfigurasie is onvoldoende."
+ender.session.storage_response_invalid: "Die sesie-opslagoperasie kon nie voltooien nie."
+ender.session.update_requires_revision: "Die sesie update vereis 'n herziening."

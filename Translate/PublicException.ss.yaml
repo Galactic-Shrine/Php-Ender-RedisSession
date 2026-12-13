@@ -1,0 +1,5 @@
+ender.session.expired: "Ngena ngemvume kuqala."
+ender.session.identifier_invalid: "I-ID ye-Session isikhumba."
+ender.session.storage_prefix_invalid: "Ngena ngemvume nge-Session Storage isikhumba."
+ender.session.storage_response_invalid: "Ngena ngemvume lokushisa ukunakekelwa."
+ender.session.update_requires_revision: "Ngena ngemvume ku-Session Update kufanele ku-Review."

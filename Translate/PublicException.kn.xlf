@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="kn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.session.expired" xml:space="preserve"><source>The session has expired.</source><target>ಇದಕ್ಕೆ ಪ್ರತಿಕ್ರಿಯಿಸಿದರೆ, session expired.</target></trans-unit>
+      <trans-unit id="ender.session.identifier_invalid" xml:space="preserve"><source>The session identifier is invalid.</source><target>ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಾಗಿದೆ.</target></trans-unit>
+      <trans-unit id="ender.session.storage_prefix_invalid" xml:space="preserve"><source>The session storage configuration is invalid.</source><target>Session Storage Configuration ಇತ್ಯಾದಿ ಅನ್ವಯವಾಗುತ್ತದೆ.</target></trans-unit>
+      <trans-unit id="ender.session.storage_response_invalid" xml:space="preserve"><source>The session storage operation could not be completed.</source><target>ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಅಧಿವೇಶನವನ್ನು ಪ್ರಾರಂಭಿಸುವುದಿಲ್ಲ.</target></trans-unit>
+      <trans-unit id="ender.session.update_requires_revision" xml:space="preserve"><source>The session update requires a revision.</source><target>Updated session: ಅಧ್ಯಯನಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಅಧ್ಯಯನಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ</target></trans-unit>
+    </body>
+  </file>
+</xliff>

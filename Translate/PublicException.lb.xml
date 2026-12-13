@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Déi Session gëtt verlängert.</text>
+  <text key="ender.session.identifier_invalid">D&#x27;Session Identifier ass invalid.</text>
+  <text key="ender.session.storage_prefix_invalid">D&#x27;Session Storage Configuratioun ass invalid.</text>
+  <text key="ender.session.storage_response_invalid">D&#x27;Session Storage Operatioun kann net gemaach ginn.</text>
+  <text key="ender.session.update_requires_revision">De Session Update erfordert eng Revision.</text>
+</translations>

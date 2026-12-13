@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ilo" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.session.expired" xml:space="preserve"><source>The session has expired.</source><target>Agbiruk iti session.</target></trans-unit>
+      <trans-unit id="ender.session.identifier_invalid" xml:space="preserve"><source>The session identifier is invalid.</source><target>Agtawenak idi iti insiden ti insiden.</target></trans-unit>
+      <trans-unit id="ender.session.storage_prefix_invalid" xml:space="preserve"><source>The session storage configuration is invalid.</source><target>Agtawenak idi iti konfiguración ti session storage.</target></trans-unit>
+      <trans-unit id="ender.session.storage_response_invalid" xml:space="preserve"><source>The session storage operation could not be completed.</source><target>Ti operasion iti session storage ket saan a pagsasaritaan dagitoy.</target></trans-unit>
+      <trans-unit id="ender.session.update_requires_revision" xml:space="preserve"><source>The session update requires a revision.</source><target>Agbiruk iti update a session.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

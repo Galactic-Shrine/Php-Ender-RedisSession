@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Серіктің сессияға дейін.",
+  "ender.session.identifier_invalid": "Серіктің қағидалар мен қағидалар мен қағидалар мен қағидалар.",
+  "ender.session.storage_prefix_invalid": "Содан соң, сессиялық конфігурация негiлiлi.",
+  "ender.session.storage_response_invalid": "Серіктің сессиялық операциясы қолдан тұтынуды.",
+  "ender.session.update_requires_revision": "Ауыздан шығыстардан тұрады."
+}

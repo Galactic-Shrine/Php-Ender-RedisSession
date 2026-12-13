@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Tá an seisiún imithe in éag.</text>
+  <text key="ender.session.identifier_invalid">Tá aitheantóir an tseisiúin neamhbhailí.</text>
+  <text key="ender.session.storage_prefix_invalid">Tá cumraíocht stórála an tseisiúin neamhbhailí.</text>
+  <text key="ender.session.storage_response_invalid">Níorbh fhéidir an oibríocht stórála seisiúin a chríochnú.</text>
+  <text key="ender.session.update_requires_revision">Ní mór athbhreithniú a dhéanamh ar nuashonrú na seisiún.</text>
+</translations>

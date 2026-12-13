@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">會議已過期。</text>
+  <text key="ender.session.identifier_invalid">會議認證不合法。</text>
+  <text key="ender.session.storage_prefix_invalid">會議儲存設定不合法。</text>
+  <text key="ender.session.storage_response_invalid">會話儲存操作無法完成。</text>
+  <text key="ender.session.update_requires_revision">第 二 章</text>
+</translations>

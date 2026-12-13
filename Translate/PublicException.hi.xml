@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">सत्र समाप्त हो गया है।</text>
+  <text key="ender.session.identifier_invalid">सत्र पहचानकर्ता अमान्य है।</text>
+  <text key="ender.session.storage_prefix_invalid">सत्र भंडारण विन्यास अमान्य है।</text>
+  <text key="ender.session.storage_response_invalid">सत्र भंडारण संचालन पूरा नहीं किया जा सकता है।</text>
+  <text key="ender.session.update_requires_revision">सत्र अद्यतन एक संशोधन की आवश्यकता है।</text>
+</translations>

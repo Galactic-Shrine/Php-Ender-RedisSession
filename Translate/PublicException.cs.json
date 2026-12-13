@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Zasedání skončilo.",
+  "ender.session.identifier_invalid": "Identifikátor relace je neplatný.",
+  "ender.session.storage_prefix_invalid": "Konfigurace úložiště relace je neplatná.",
+  "ender.session.storage_response_invalid": "Nelze dokončit provoz relace úložiště.",
+  "ender.session.update_requires_revision": "Aktualizace relace vyžaduje revizi."
+}

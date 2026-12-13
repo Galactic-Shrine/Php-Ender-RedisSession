@@ -1,0 +1,5 @@
+ender.session.expired: "ഇക്കാലം അവസാനിച്ചു."
+ender.session.identifier_invalid: "സെൻസേഷൻ അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട്."
+ender.session.storage_prefix_invalid: "session storage configuration എന്ന നിലവിൽ നിരാശമാണ്."
+ender.session.storage_response_invalid: "സെൻസസ് ഓർഡർ ഓർഡർ പൂർത്തിയാക്കാനാവില്ല."
+ender.session.update_requires_revision: "ഇക്കാര്യത്തിൽ ഒരു മാറ്റം ആവശ്യമാണ്."

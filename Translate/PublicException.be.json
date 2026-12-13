@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Сёння сеанс заканчваецца.",
+  "ender.session.identifier_invalid": "Аналіз сеанса невызначаны.",
+  "ender.session.storage_prefix_invalid": "Заявы і абмоўкі пра абмежаванне адказнасці не працуюць.",
+  "ender.session.storage_response_invalid": "Праведзеная праверка паказала, што ўстанова не працуе ўжо некалькі месяцаў.",
+  "ender.session.update_requires_revision": "Актуальнасць сеанса патрабуе перагляду."
+}

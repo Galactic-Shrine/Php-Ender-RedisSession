@@ -1,0 +1,5 @@
+ender.session.expired: "အဆိုပါ session ကိုအချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်"
+ender.session.identifier_invalid: "အဆိုပါ Session ID ကို invalid ဖြစ်ပါသည်။"
+ender.session.storage_prefix_invalid: "အဆိုပါ session storage ကို configuration ကို invalid ဖြစ်ပါသည်။"
+ender.session.storage_response_invalid: "အဆိုပါ session storage အလုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်"
+ender.session.update_requires_revision: "အဆိုပါ session update ကိုပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်."

@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Oturum sona erdi.",
+  "ender.session.identifier_invalid": "Oturum tanımlayıcısı geçersizdir.",
+  "ender.session.storage_prefix_invalid": "Oturum depolama yapılandırması geçersizdir.",
+  "ender.session.storage_response_invalid": "Oturum depolama operasyonu tamamlanmadı.",
+  "ender.session.update_requires_revision": "Oturum güncellemesi revizyon gerektirir."
+}

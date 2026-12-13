@@ -1,0 +1,5 @@
+ender.session.expired: "سیشن ختم ہو گیا ہے."
+ender.session.identifier_invalid: "سیشن شناخت کنندہ نامناسب ہے."
+ender.session.storage_prefix_invalid: "سیشن محفوظ پرو فا ئل نا اهل ہے"
+ender.session.storage_response_invalid: "سیشن اسٹور آپریشن مکمل نہیں ہو سکا۔"
+ender.session.update_requires_revision: "سیشن اپ لوڈ کی ضرورت ہے."

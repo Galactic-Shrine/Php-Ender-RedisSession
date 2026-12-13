@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "I-Session isikhumba.",
+  "ender.session.identifier_invalid": "I-Identificator ye-Session kuyinto inkinga.",
+  "ender.session.storage_prefix_invalid": "Ukucaciswa kwe-Session Storage isikhwama.",
+  "ender.session.storage_response_invalid": "I-Session Storage Operation ayikwazi kuqala.",
+  "ender.session.update_requires_revision": "I-Session Update kufanele ku-Review."
+}

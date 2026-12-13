@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">I-Session isikhumba.</text>
+  <text key="ender.session.identifier_invalid">I-Identificator ye-Session kuyinto inkinga.</text>
+  <text key="ender.session.storage_prefix_invalid">Ukucaciswa kwe-Session Storage isikhwama.</text>
+  <text key="ender.session.storage_response_invalid">I-Session Storage Operation ayikwazi kuqala.</text>
+  <text key="ender.session.update_requires_revision">I-Session Update kufanele ku-Review.</text>
+</translations>

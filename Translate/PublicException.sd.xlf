@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="sd" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.session.expired" xml:space="preserve"><source>The session has expired.</source><target>جلسو ختم ٿيو.</target></trans-unit>
+      <trans-unit id="ender.session.identifier_invalid" xml:space="preserve"><source>The session identifier is invalid.</source><target>ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ.</target></trans-unit>
+      <trans-unit id="ender.session.storage_prefix_invalid" xml:space="preserve"><source>The session storage configuration is invalid.</source><target>ان کي ان جي انڪار ڪيو ويو آهي.</target></trans-unit>
+      <trans-unit id="ender.session.storage_response_invalid" xml:space="preserve"><source>The session storage operation could not be completed.</source><target>ان کي ان جي تخزين جي عملن کي ختم نه ڪيو وڃي.</target></trans-unit>
+      <trans-unit id="ender.session.update_requires_revision" xml:space="preserve"><source>The session update requires a revision.</source><target>ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ ان کان پوءِ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

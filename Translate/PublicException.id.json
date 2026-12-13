@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Sesi ini telah berakhir.",
+  "ender.session.identifier_invalid": "Pengenal sesi tak valid.",
+  "ender.session.storage_prefix_invalid": "Konfigurasi penyimpanan sesi tidak valid.",
+  "ender.session.storage_response_invalid": "Operasi penyimpanan sesi tidak dapat diselesaikan.",
+  "ender.session.update_requires_revision": "Pemutakhiran sesi memerlukan suatu revisi."
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Sesjonen er utløpt.</text>
+  <text key="ender.session.identifier_invalid">Øktidentifikatoren er ugyldig.</text>
+  <text key="ender.session.storage_prefix_invalid">Konfigurasjonen for øktlagring er ugyldig.</text>
+  <text key="ender.session.storage_response_invalid">Sesjonslagringsoperasjonen kunne ikke gjennomføres.</text>
+  <text key="ender.session.update_requires_revision">Øktoppdateringen krever en revisjon.</text>
+</translations>

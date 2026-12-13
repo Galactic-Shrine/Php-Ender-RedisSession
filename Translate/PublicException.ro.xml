@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Sesiunea a expirat.</text>
+  <text key="ender.session.identifier_invalid">Identificatorul sesiunii este invalid.</text>
+  <text key="ender.session.storage_prefix_invalid">Configuraţia de stocare a sesiunii este invalidă.</text>
+  <text key="ender.session.storage_response_invalid">Operaţiunea de stocare a sesiunii nu a putut fi finalizată.</text>
+  <text key="ender.session.update_requires_revision">Actualizarea sesiunii necesită o revizuire.</text>
+</translations>

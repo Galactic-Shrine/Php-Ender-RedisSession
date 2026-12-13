@@ -1,0 +1,5 @@
+ender.session.expired: "ಇದಕ್ಕೆ ಪ್ರತಿಕ್ರಿಯಿಸಿದರೆ, session expired."
+ender.session.identifier_invalid: "ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಾಗಿದೆ."
+ender.session.storage_prefix_invalid: "Session Storage Configuration ಇತ್ಯಾದಿ ಅನ್ವಯವಾಗುತ್ತದೆ."
+ender.session.storage_response_invalid: "ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ಅಧಿವೇಶನವನ್ನು ಪ್ರಾರಂಭಿಸುವುದಿಲ್ಲ."
+ender.session.update_requires_revision: "Updated session: ಅಧ್ಯಯನಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಅಧ್ಯಯನಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ"

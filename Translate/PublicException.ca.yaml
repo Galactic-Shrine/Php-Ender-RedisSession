@@ -1,0 +1,5 @@
+ender.session.expired: "La sessió ha caducat."
+ender.session.identifier_invalid: "L' identificador de sessió no és vàlid."
+ender.session.storage_prefix_invalid: "La configuració d' emmagatzematge de sessió no és vàlida."
+ender.session.storage_response_invalid: "No s' ha pogut completar l' operació d' emmagatzematge de sessió."
+ender.session.update_requires_revision: "L' actualització de la sessió requereix una revisió."

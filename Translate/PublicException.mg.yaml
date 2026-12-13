@@ -1,0 +1,5 @@
+ender.session.expired: "Nandritra izany fotoana izany, ny fivoriana dia nanomboka."
+ender.session.identifier_invalid: "Ny fanehoan-kevitra momba ny fitsidihana dia tsy azo atao."
+ender.session.storage_prefix_invalid: "Ny fametrahana ny fitehirizana session dia tsy azo atao."
+ender.session.storage_response_invalid: "Tsy afaka ny fametrahana ny fametrahana ny fivoriana."
+ender.session.update_requires_revision: "Ny fampahafantarana amin'ny fitsidihana dia mila fanavaozana."

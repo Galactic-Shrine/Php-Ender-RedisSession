@@ -1,0 +1,5 @@
+ender.session.expired: "The session ya ce."
+ender.session.identifier_invalid: "The session identifier ne mai amfani."
+ender.session.storage_prefix_invalid: "The session kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin."
+ender.session.storage_response_invalid: "The session kayayyakin aiki ne ka iya sauke."
+ender.session.update_requires_revision: "The session update yana da tsayawa."

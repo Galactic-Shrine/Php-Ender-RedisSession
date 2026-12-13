@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Session yn cael ei wneud yn ôl.</text>
+  <text key="ender.session.identifier_invalid">Mae&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil yn defnydd.</text>
+  <text key="ender.session.storage_prefix_invalid">Mae&#x27;r cwsmeriaid o&#x27;r cwsmeriaid yn defnydd.</text>
+  <text key="ender.session.storage_response_invalid">Mae&#x27;r ffatri o&#x27;r ffatri o&#x27;r ffatri o&#x27;r ffatri o&#x27;r ffatri o&#x27;r ffatri o&#x27;r ffatri.</text>
+  <text key="ender.session.update_requires_revision">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio yn y cwsmeriaid yn cael ei ddefnyddio yn y cwsmeriaid.</text>
+</translations>

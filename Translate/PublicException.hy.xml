@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Կրթությունը ավարտվել է.</text>
+  <text key="ender.session.identifier_invalid">Հիմնական հոդված՝ Հանդիպման ID-ը անպայման է։</text>
+  <text key="ender.session.storage_prefix_invalid">Հիմնական հոդված՝ Հաղթանակի սենյակը սխալ է։</text>
+  <text key="ender.session.storage_response_invalid">Աշխատանքային հեղափոխության գործունեությունը չի կարողացել ավարտվել։</text>
+  <text key="ender.session.update_requires_revision">Հիմնական հոդված՝ Հաղթանակը անհրաժեշտ է վերականգնվել։</text>
+</translations>

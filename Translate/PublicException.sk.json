@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Zasadnutie skončilo.",
+  "ender.session.identifier_invalid": "Identifikátor sedenia je neplatný.",
+  "ender.session.storage_prefix_invalid": "Konfigurácia úložiska sedenia je neplatná.",
+  "ender.session.storage_response_invalid": "Operácia úložiska nemohla byť dokončená.",
+  "ender.session.update_requires_revision": "Aktualizácia sedenia si vyžaduje revíziu."
+}

@@ -1,0 +1,5 @@
+ender.session.expired: "A sesión expirou."
+ender.session.identifier_invalid: "O identificador da sesión é inválido."
+ender.session.storage_prefix_invalid: "A configuración de almacenamento da sesión é inválida."
+ender.session.storage_response_invalid: "Non se puido completar a operación de almacenamento."
+ender.session.update_requires_revision: "A actualización da sesión require revisión."

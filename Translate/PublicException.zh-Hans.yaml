@@ -1,0 +1,5 @@
+ender.session.expired: "会话已过期。"
+ender.session.identifier_invalid: "会话标识符无效。"
+ender.session.storage_prefix_invalid: "会话存储配置无效。"
+ender.session.storage_response_invalid: "会话存储操作无法完成。"
+ender.session.update_requires_revision: "届会更新需要修订。"

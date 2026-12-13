@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">La sessió ha caducat.</text>
+  <text key="ender.session.identifier_invalid">L&#x27; identificador de sessió no és vàlid.</text>
+  <text key="ender.session.storage_prefix_invalid">La configuració d&#x27; emmagatzematge de sessió no és vàlida.</text>
+  <text key="ender.session.storage_response_invalid">No s&#x27; ha pogut completar l&#x27; operació d&#x27; emmagatzematge de sessió.</text>
+  <text key="ender.session.update_requires_revision">L&#x27; actualització de la sessió requereix una revisió.</text>
+</translations>

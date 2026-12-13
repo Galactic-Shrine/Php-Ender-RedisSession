@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Mkutano ulikuwa umekwisha.</text>
+  <text key="ender.session.identifier_invalid">Kitambulisho cha kikao ni batili.</text>
+  <text key="ender.session.storage_prefix_invalid">Utaratibu wa kuhifadhi chumba ni batili.</text>
+  <text key="ender.session.storage_response_invalid">Operesheni ya uokoaji haikuweza kukamilika.</text>
+  <text key="ender.session.update_requires_revision">Mabadiliko ya katiba yanahitaji marekebisho.</text>
+</translations>

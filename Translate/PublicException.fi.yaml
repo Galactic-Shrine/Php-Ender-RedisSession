@@ -1,0 +1,5 @@
+ender.session.expired: "Istunto on päättynyt."
+ender.session.identifier_invalid: "Istunnon tunniste on virheellinen."
+ender.session.storage_prefix_invalid: "Istunnon tallennusasetus on virheellinen."
+ender.session.storage_response_invalid: "Istunnon tallennustoimintoa ei voitu suorittaa loppuun."
+ender.session.update_requires_revision: "Istuntopäivitys vaatii tarkistusta."

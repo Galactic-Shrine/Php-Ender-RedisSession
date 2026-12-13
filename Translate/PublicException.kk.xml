@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Серіктің сессияға дейін.</text>
+  <text key="ender.session.identifier_invalid">Серіктің қағидалар мен қағидалар мен қағидалар мен қағидалар.</text>
+  <text key="ender.session.storage_prefix_invalid">Содан соң, сессиялық конфігурация негiлiлi.</text>
+  <text key="ender.session.storage_response_invalid">Серіктің сессиялық операциясы қолдан тұтынуды.</text>
+  <text key="ender.session.update_requires_revision">Ауыздан шығыстардан тұрады.</text>
+</translations>

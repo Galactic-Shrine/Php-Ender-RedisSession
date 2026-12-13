@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">እባክዎን እባክዎን እባክዎን እባክዎን ይሆናል.</text>
+  <text key="ender.session.identifier_invalid">የሙከራ ማረጋገጫ ማረጋገጫ ማረጋገጫ አይችልም.</text>
+  <text key="ender.session.storage_prefix_invalid">የ session storage ማረጋገጫ አግኝቷል.</text>
+  <text key="ender.session.storage_response_invalid">የሙከራ መሣሪያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ ማሸጊያ</text>
+  <text key="ender.session.update_requires_revision">የሽያጭ ልጥፍ ይፈልጋሉ.</text>
+</translations>

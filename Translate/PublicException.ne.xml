@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">बैठक समाप्त भएको छ ।</text>
+  <text key="ender.session.identifier_invalid">बैठकको पहचान अभाव छ ।</text>
+  <text key="ender.session.storage_prefix_invalid">सत्र भंडारण संकलन अभाव छ ।</text>
+  <text key="ender.session.storage_response_invalid">सत्र भंडारण कार्य पूरा हुन सकेको छैन ।</text>
+  <text key="ender.session.update_requires_revision">बैठकको अद्यतन र संशोधन आवश्यक छ ।</text>
+</translations>

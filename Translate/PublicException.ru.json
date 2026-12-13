@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Сессия закончилась.",
+  "ender.session.identifier_invalid": "Идентификатор сеанса недействителен.",
+  "ender.session.storage_prefix_invalid": "Конфигурация хранилища сеанса недействительна.",
+  "ender.session.storage_response_invalid": "Операция по хранению сеанса не могла быть завершена.",
+  "ender.session.update_requires_revision": "Обновление сессии требует пересмотра."
+}

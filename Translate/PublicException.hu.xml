@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Az ülés lejárt.</text>
+  <text key="ender.session.identifier_invalid">A munkamenet azonosítója érvénytelen.</text>
+  <text key="ender.session.storage_prefix_invalid">A munkamenet-tárolási konfiguráció érvénytelen.</text>
+  <text key="ender.session.storage_response_invalid">A munkamenet-tárolási művelet nem fejeződött be.</text>
+  <text key="ender.session.update_requires_revision">A munkamenet frissítéséhez felülvizsgálatra van szükség.</text>
+</translations>

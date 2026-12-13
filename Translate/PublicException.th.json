@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "การประชุมหมดอายุแล้ว",
+  "ender.session.identifier_invalid": "การแสดงตัวของเซสชันไม่ถูกต้อง",
+  "ender.session.storage_prefix_invalid": "การปรับแต่งการจัดเก็บกลุ่มงานไม่ถูกต้อง",
+  "ender.session.storage_response_invalid": "ไม่สามารถปฏิบัติการจัดเก็บกลุ่มงานเสร็จสมบูรณ์ได้",
+  "ender.session.update_requires_revision": "การอัปเดตของเซสชันต้องการการปรับปรุง"
+}

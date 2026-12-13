@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ml" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.session.expired" xml:space="preserve"><source>The session has expired.</source><target>ഇക്കാലം അവസാനിച്ചു.</target></trans-unit>
+      <trans-unit id="ender.session.identifier_invalid" xml:space="preserve"><source>The session identifier is invalid.</source><target>സെൻസേഷൻ അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട് അക്കൗണ്ട്.</target></trans-unit>
+      <trans-unit id="ender.session.storage_prefix_invalid" xml:space="preserve"><source>The session storage configuration is invalid.</source><target>session storage configuration എന്ന നിലവിൽ നിരാശമാണ്.</target></trans-unit>
+      <trans-unit id="ender.session.storage_response_invalid" xml:space="preserve"><source>The session storage operation could not be completed.</source><target>സെൻസസ് ഓർഡർ ഓർഡർ പൂർത്തിയാക്കാനാവില്ല.</target></trans-unit>
+      <trans-unit id="ender.session.update_requires_revision" xml:space="preserve"><source>The session update requires a revision.</source><target>ഇക്കാര്യത്തിൽ ഒരു മാറ്റം ആവശ്യമാണ്.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

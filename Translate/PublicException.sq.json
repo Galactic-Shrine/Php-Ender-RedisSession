@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Seanca ka skaduar.",
+  "ender.session.identifier_invalid": "Identifikimi është i pavlefshëm.",
+  "ender.session.storage_prefix_invalid": "Konfigurimi i ruajtjes së seancës është i pavlefshëm.",
+  "ender.session.storage_response_invalid": "Operacioni i ruajtjes së seancës nuk mund të kryhet.",
+  "ender.session.update_requires_revision": "Rifreskorja e seancës kërkon një rishikim."
+}

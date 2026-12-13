@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">การประชุมหมดอายุแล้ว</text>
+  <text key="ender.session.identifier_invalid">การแสดงตัวของเซสชันไม่ถูกต้อง</text>
+  <text key="ender.session.storage_prefix_invalid">การปรับแต่งการจัดเก็บกลุ่มงานไม่ถูกต้อง</text>
+  <text key="ender.session.storage_response_invalid">ไม่สามารถปฏิบัติการจัดเก็บกลุ่มงานเสร็จสมบูรณ์ได้</text>
+  <text key="ender.session.update_requires_revision">การอัปเดตของเซสชันต้องการการปรับปรุง</text>
+</translations>

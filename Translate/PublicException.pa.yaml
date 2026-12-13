@@ -1,0 +1,5 @@
+ender.session.expired: "ਸਿਸਟਮ ਨੂੰ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਹੈ."
+ender.session.identifier_invalid: "ਸਿਸਟਮ ਟਿੱਪਣੀ ਨਹੀ ਹੈ."
+ender.session.storage_prefix_invalid: "Session Storage Configuration ਨਹੀ ਹੈ."
+ender.session.storage_response_invalid: "ਸਿਸਟਮ ਦੀ ਸਟੋਰੇਜ਼ ਕਾਰਵਾਈ ਨੂੰ ਪੂਰਾ ਕਰਨ ਲਈ ਯੋਗ ਹੋ ਸਕਦਾ ਹੈ."
+ender.session.update_requires_revision: "ਸਿਸਟਮ ਨੂੰ ਅੱਪਡੇਟ ਕਰਨ ਦੀ ਲੋੜ ਹੈ."

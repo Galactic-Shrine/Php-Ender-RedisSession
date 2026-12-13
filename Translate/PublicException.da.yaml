@@ -1,0 +1,5 @@
+ender.session.expired: "Mødet er udløbet."
+ender.session.identifier_invalid: "Sessionsidentifikationen er ugyldig."
+ender.session.storage_prefix_invalid: "Opsætning af sessionsopbevaring er ugyldig."
+ender.session.storage_response_invalid: "Sessionsopbevaring kunne ikke afsluttes."
+ender.session.update_requires_revision: "Opdateringen af sessionen kræver en revision."

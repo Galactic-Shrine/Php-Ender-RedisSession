@@ -1,0 +1,5 @@
+ender.session.expired: "Sesi ieu geus habis."
+ender.session.identifier_invalid: "ID session nyaéta non valid."
+ender.session.storage_prefix_invalid: "Konfigurasi simpanan session teu sah."
+ender.session.storage_response_invalid: "Operasi penyimpanan session teu bisa dipenuhi."
+ender.session.update_requires_revision: "Updates session kudu diperbaharui."

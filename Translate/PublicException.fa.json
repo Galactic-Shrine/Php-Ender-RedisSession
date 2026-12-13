@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "جلسه منقضی شده است.",
+  "ender.session.identifier_invalid": "شناسه جلسه بی اعتبار است.",
+  "ender.session.storage_prefix_invalid": "تنظیمات ذخیره سازی جلسه بی اعتبار است.",
+  "ender.session.storage_response_invalid": "عملیات ذخیره سازی جلسه را نمی توان تکمیل کرد.",
+  "ender.session.update_requires_revision": "به روز رسانی جلسه نیاز به تجدید نظر دارد."
+}

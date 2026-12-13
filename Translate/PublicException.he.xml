@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">הפגישה הסתיימה.</text>
+  <text key="ender.session.identifier_invalid">מזהה הפגישה הוא לא חוקי.</text>
+  <text key="ender.session.storage_prefix_invalid">התצורה של אחסון הישיבה היא לא חוקית.</text>
+  <text key="ender.session.storage_response_invalid">לא ניתן להשלים את פעולת האחסון.</text>
+  <text key="ender.session.update_requires_revision">עדכון הפגישה דורש תיקון.</text>
+</translations>

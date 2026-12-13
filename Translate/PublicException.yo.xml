@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Ni ibamu ni ibamu ni ibamu.</text>
+  <text key="ender.session.identifier_invalid">Iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso.</text>
+  <text key="ender.session.storage_prefix_invalid">Awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso.</text>
+  <text key="ender.session.storage_response_invalid">Iṣakoso ti akọkọ ti akọkọ ti akọkọ ti akọkọ ti akọkọ ti akọkọ ti akọkọ ti akọkọ ti akọkọ.</text>
+  <text key="ender.session.update_requires_revision">Iṣakoso ti akọkọ ti o ti wa ni o wa ni awọn akọkọ.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">সেশানের মেয়াদ উত্তীর্ণ হয়েছে।</text>
+  <text key="ender.session.identifier_invalid">সেশানের পরিচিতি বৈধ নয়।</text>
+  <text key="ender.session.storage_prefix_invalid">সেশানের কনফিগারেশন বৈধ নয়।</text>
+  <text key="ender.session.storage_response_invalid">সেশন সংরক্ষণ করা যায়নি।</text>
+  <text key="ender.session.update_requires_revision">সেশানের জন্য আবশ্যক পরিবর্তন</text>
+</translations>

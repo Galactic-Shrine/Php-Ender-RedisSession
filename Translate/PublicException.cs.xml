@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Zasedání skončilo.</text>
+  <text key="ender.session.identifier_invalid">Identifikátor relace je neplatný.</text>
+  <text key="ender.session.storage_prefix_invalid">Konfigurace úložiště relace je neplatná.</text>
+  <text key="ender.session.storage_response_invalid">Nelze dokončit provoz relace úložiště.</text>
+  <text key="ender.session.update_requires_revision">Aktualizace relace vyžaduje revizi.</text>
+</translations>

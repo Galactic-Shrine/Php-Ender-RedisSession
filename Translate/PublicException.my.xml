@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">အဆိုပါ session ကိုအချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်</text>
+  <text key="ender.session.identifier_invalid">အဆိုပါ Session ID ကို invalid ဖြစ်ပါသည်။</text>
+  <text key="ender.session.storage_prefix_invalid">အဆိုပါ session storage ကို configuration ကို invalid ဖြစ်ပါသည်။</text>
+  <text key="ender.session.storage_response_invalid">အဆိုပါ session storage အလုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်</text>
+  <text key="ender.session.update_requires_revision">အဆိုပါ session update ကိုပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်.</text>
+</translations>

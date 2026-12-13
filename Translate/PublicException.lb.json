@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Déi Session gëtt verlängert.",
+  "ender.session.identifier_invalid": "D'Session Identifier ass invalid.",
+  "ender.session.storage_prefix_invalid": "D'Session Storage Configuratioun ass invalid.",
+  "ender.session.storage_response_invalid": "D'Session Storage Operatioun kann net gemaach ginn.",
+  "ender.session.update_requires_revision": "De Session Update erfordert eng Revision."
+}

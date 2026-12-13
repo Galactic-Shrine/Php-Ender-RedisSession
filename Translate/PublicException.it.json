@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "La sessione è scaduta.",
+  "ender.session.identifier_invalid": "L'identificatore di sessione non è valido.",
+  "ender.session.storage_prefix_invalid": "La configurazione di archiviazione della sessione non è valida.",
+  "ender.session.storage_response_invalid": "L'operazione di archiviazione della sessione non poteva essere completata.",
+  "ender.session.update_requires_revision": "L'aggiornamento della sessione richiede una revisione."
+}

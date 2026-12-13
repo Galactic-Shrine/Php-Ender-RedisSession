@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Saioa iraungi egin da.</text>
+  <text key="ender.session.identifier_invalid">Saioaren identifikatzailea ez da baliozkoa.</text>
+  <text key="ender.session.storage_prefix_invalid">Saioa gordetzeko konfigurazioa ez da baliozkoa.</text>
+  <text key="ender.session.storage_response_invalid">Ezin izan da saioaren biltegi-eragiketa burutu.</text>
+  <text key="ender.session.update_requires_revision">Saio-eguneratzeak berrikuspena eskatzen du.</text>
+</translations>

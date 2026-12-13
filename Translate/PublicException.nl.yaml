@@ -1,0 +1,5 @@
+ender.session.expired: "De sessie is afgelopen."
+ender.session.identifier_invalid: "De sessie-identificatie is ongeldig."
+ender.session.storage_prefix_invalid: "De opslagconfiguratie van de sessie is ongeldig."
+ender.session.storage_response_invalid: "De sessie-opslagbewerking kon niet worden voltooid."
+ender.session.update_requires_revision: "De sessie-update vereist een herziening."

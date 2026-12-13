@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Sessionen har gått ut.</text>
+  <text key="ender.session.identifier_invalid">Sessionsidentifieraren är ogiltig.</text>
+  <text key="ender.session.storage_prefix_invalid">Konfigurationen för sessionsförvaring är ogiltig.</text>
+  <text key="ender.session.storage_response_invalid">Sessionens lagringsoperation kunde inte slutföras.</text>
+  <text key="ender.session.update_requires_revision">sessionsuppdateringen kräver en revidering.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Ang session mao ang tibuok.</text>
+  <text key="ender.session.identifier_invalid">Ang session identifier mao ang invalid.</text>
+  <text key="ender.session.storage_prefix_invalid">Ang configuration sa session sa storage mao ang invalid.</text>
+  <text key="ender.session.storage_response_invalid">Ang operasyon sa session sa storage mao ang wala sa pagpanag.</text>
+  <text key="ender.session.update_requires_revision">Ang update sa session mao ang kinahanglan nga ang revision.</text>
+</translations>

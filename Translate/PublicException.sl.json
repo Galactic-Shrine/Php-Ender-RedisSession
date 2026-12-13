@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Zasedanje je poteklo.",
+  "ender.session.identifier_invalid": "Identifikator seje ni veljaven.",
+  "ender.session.storage_prefix_invalid": "Nastavitve shranjevanja sej so neveljavne.",
+  "ender.session.storage_response_invalid": "Načina shranjevanja seje ni bilo mogoče dokončati.",
+  "ender.session.update_requires_revision": "Posodobitev seje zahteva revizijo."
+}

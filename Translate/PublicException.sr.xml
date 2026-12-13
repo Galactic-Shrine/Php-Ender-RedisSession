@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Састанак је истекао.</text>
+  <text key="ender.session.identifier_invalid">Идентификатор сесије је невалидан.</text>
+  <text key="ender.session.storage_prefix_invalid">Конфигурација складиштења сесије је немогућа.</text>
+  <text key="ender.session.storage_response_invalid">Операција за складиштење сесије није могла бити завршена.</text>
+  <text key="ender.session.update_requires_revision">Ажурирање сесије захтева ревизију.</text>
+</translations>

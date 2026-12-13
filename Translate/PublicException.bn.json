@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "সেশানের মেয়াদ উত্তীর্ণ হয়েছে।",
+  "ender.session.identifier_invalid": "সেশানের পরিচিতি বৈধ নয়।",
+  "ender.session.storage_prefix_invalid": "সেশানের কনফিগারেশন বৈধ নয়।",
+  "ender.session.storage_response_invalid": "সেশন সংরক্ষণ করা যায়নি।",
+  "ender.session.update_requires_revision": "সেশানের জন্য আবশ্যক পরিবর্তন"
+}

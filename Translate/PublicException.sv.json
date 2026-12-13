@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Sessionen har gått ut.",
+  "ender.session.identifier_invalid": "Sessionsidentifieraren är ogiltig.",
+  "ender.session.storage_prefix_invalid": "Konfigurationen för sessionsförvaring är ogiltig.",
+  "ender.session.storage_response_invalid": "Sessionens lagringsoperation kunde inte slutföras.",
+  "ender.session.update_requires_revision": "sessionsuppdateringen kräver en revidering."
+}

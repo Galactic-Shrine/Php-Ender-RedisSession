@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Bridge\RedisSession;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Bridge\RedisClient\RedisClientInterface;
 use GalacticShrine\Ender\Session\Exception\SessionConflictException;
 use GalacticShrine\Ender\Session\SessionRecord;
@@ -44,7 +45,10 @@ LUA;
         private string $Prefix = 'ender:session:',
     ) {
         if ($Prefix === '' || strlen($Prefix) > 128 || preg_match('/[\s\x00-\x1F]/', $Prefix)) {
-            throw new InvalidArgumentException('Invalid Redis session prefix.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Invalid Redis session prefix.'),
+                'ender.session.storage_prefix_invalid',
+            );
         }
     }
 
@@ -52,13 +56,26 @@ LUA;
     {
         $Raw = $this->Redis->Command('GET', $this->Key($Id));
         if ($Raw === false || $Raw === null) { return null; }
-        if (!is_string($Raw)) { throw new RuntimeException('Unexpected Redis session response.'); }
+        if (!is_string($Raw)) {
+            throw ExceptionMessages::Attach(
+                new RuntimeException('Unexpected Redis session response.'),
+                'ender.session.storage_response_invalid',
+            );
+        }
         try { $Record = json_decode($Raw, true, 32, JSON_THROW_ON_ERROR); }
-        catch (JsonException $Error) { throw new RuntimeException('Corrupted Redis session JSON.', 0, $Error); }
+        catch (JsonException $Error) {
+            throw ExceptionMessages::Attach(
+                new RuntimeException('Corrupted Redis session JSON.', 0, $Error),
+                'ender.session.stored_record_invalid',
+            );
+        }
         if (!is_array($Record) || !is_array($Record['values'] ?? null)
             || !is_int($Record['expires_at'] ?? null) || !is_int($Record['revision'] ?? null)
             || $Record['revision'] < 1) {
-            throw new RuntimeException('Corrupted Redis session record.');
+            throw ExceptionMessages::Attach(
+                new RuntimeException('Corrupted Redis session record.'),
+                'ender.session.stored_record_invalid',
+            );
         }
         if ($Record['expires_at'] <= time()) { return null; }
         return new SessionRecord($Id, $Record['values'], $Record['expires_at'], $Record['revision']);
@@ -70,15 +87,26 @@ LUA;
      */
     public function Write(SessionRecord $Record): void
     {
-        throw new LogicException('Use WriteIfUnchanged() for Redis sessions.');
+        throw ExceptionMessages::Attach(
+            new LogicException('Use WriteIfUnchanged() for Redis sessions.'),
+            'ender.session.update_requires_revision',
+        );
     }
 
     public function WriteIfUnchanged(SessionRecord $Record, ?int $ExpectedRevision): int
     {
         if ($ExpectedRevision !== null && $ExpectedRevision < 1) {
-            throw new InvalidArgumentException('Expected revision must be positive.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Expected revision must be positive.'),
+                'ender.session.expected_revision_invalid',
+            );
         }
-        if ($Record->ExpiresAt <= time()) { throw new InvalidArgumentException('Session has already expired.'); }
+        if ($Record->ExpiresAt <= time()) {
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Session has already expired.'),
+                'ender.session.expired',
+            );
+        }
         try {
             $Data = json_encode([
                 'values' => $Record->Values,
@@ -86,12 +114,18 @@ LUA;
                 'revision' => 0,
             ], JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE, 32);
         } catch (JsonException $Error) {
-            throw new InvalidArgumentException('Session values must be JSON serializable.', 0, $Error);
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Session values must be JSON serializable.', 0, $Error),
+                'ender.session.data_invalid',
+            );
         }
         $Revision = $this->Redis->Command('EVAL', self::SAVE_SCRIPT, '1', $this->Key($Record->Id),
             (string) ($ExpectedRevision ?? -1), $Data, (string) $Record->ExpiresAt);
         if (!is_int($Revision) && !(is_string($Revision) && ctype_digit($Revision))) {
-            throw new RuntimeException('Unexpected Redis CAS result.');
+            throw ExceptionMessages::Attach(
+                new RuntimeException('Unexpected Redis CAS result.'),
+                'ender.session.storage_response_invalid',
+            );
         }
         if ((int) $Revision < 1) { throw new SessionConflictException(); }
         return (int) $Revision;
@@ -105,7 +139,10 @@ LUA;
     private function Key(string $Id): string
     {
         if (!preg_match('/\A[A-Za-z0-9_-]{16,128}\z/D', $Id)) {
-            throw new InvalidArgumentException('Invalid session ID for Redis storage.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Invalid session ID for Redis storage.'),
+                'ender.session.identifier_invalid',
+            );
         }
         return $this->Prefix . $Id;
     }

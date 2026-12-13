@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Сессиянын мөөнөтү аяктады.</text>
+  <text key="ender.session.identifier_invalid">Сессиянын идентификатору жараксыз.</text>
+  <text key="ender.session.storage_prefix_invalid">Сеансты сактоо конфигурациясы жараксыз.</text>
+  <text key="ender.session.storage_response_invalid">Сеансты сактоо операциясы аягына чыга алган жок.</text>
+  <text key="ender.session.update_requires_revision">Сессиянын жаңыртылышы кайра карап чыгууну талап кылат.</text>
+</translations>

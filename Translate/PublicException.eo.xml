@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">La sesio eksvalidiĝis.</text>
+  <text key="ender.session.identifier_invalid">La sesioidentigilo estas malvalida.</text>
+  <text key="ender.session.storage_prefix_invalid">La sesiostokado konfiguracio estas malvalida.</text>
+  <text key="ender.session.storage_response_invalid">La sesiostoka operacio ne povus esti kompletigita.</text>
+  <text key="ender.session.update_requires_revision">La sesioĝisdatigo postulas revizion.</text>
+</translations>

@@ -1,0 +1,5 @@
+ender.session.expired: "セッションが終了しました。"
+ender.session.identifier_invalid: "セッション識別子は無効です。"
+ender.session.storage_prefix_invalid: "セッションストレージの設定は無効です。"
+ender.session.storage_response_invalid: "セッションのストレージ操作は完了できませんでした。"
+ender.session.update_requires_revision: "セッションの更新にはリビジョンが必要です。"

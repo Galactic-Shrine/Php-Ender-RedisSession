@@ -1,0 +1,5 @@
+ender.session.expired: "சந்திப்பு முடிந்து விட்டது."
+ender.session.identifier_invalid: "அடையாள அட்டை அந்நிய செலாவணி அந்நிய செலாவணி"
+ender.session.storage_prefix_invalid: "Session storage configuration தவறானது."
+ender.session.storage_response_invalid: "அந்நிய செலாவணி சேமிப்பு செயல்பாடுகள் முழுமையாக நிறைவேற்றப்படவில்லை."
+ender.session.update_requires_revision: "The update of the session requires a revision என்பார்கள்."

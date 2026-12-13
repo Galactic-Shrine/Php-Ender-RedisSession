@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Sesyon a te fin.</text>
+  <text key="ender.session.identifier_invalid">Konteksyon an nan sesyon an se invalide.</text>
+  <text key="ender.session.storage_prefix_invalid">konfigirasyon an depo sesyon se invalide.</text>
+  <text key="ender.session.storage_response_invalid">Operasyon an depo se pa ka konplete.</text>
+  <text key="ender.session.update_requires_revision">Updates sesyon an bezwen yon revizyon.</text>
+</translations>

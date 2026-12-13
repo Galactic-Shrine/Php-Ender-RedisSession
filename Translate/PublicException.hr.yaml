@@ -1,0 +1,5 @@
+ender.session.expired: "Sjednica je istekla."
+ender.session.identifier_invalid: "Identifikacija sjednice je nevažeća."
+ender.session.storage_prefix_invalid: "Konfiguracija skladištenja sjednice je nevažeća."
+ender.session.storage_response_invalid: "Operacija skladištenja sjednice nije mogla biti dovršena."
+ender.session.update_requires_revision: "Obavijest o dnevnom redu zahtijeva reviziju."

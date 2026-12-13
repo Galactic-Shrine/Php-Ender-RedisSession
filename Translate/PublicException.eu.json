@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Saioa iraungi egin da.",
+  "ender.session.identifier_invalid": "Saioaren identifikatzailea ez da baliozkoa.",
+  "ender.session.storage_prefix_invalid": "Saioa gordetzeko konfigurazioa ez da baliozkoa.",
+  "ender.session.storage_response_invalid": "Ezin izan da saioaren biltegi-eragiketa burutu.",
+  "ender.session.update_requires_revision": "Saio-eguneratzeak berrikuspena eskatzen du."
+}

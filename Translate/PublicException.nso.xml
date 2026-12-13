@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.session.expired">Moka ya Moka ya Moka.</text>
+  <text key="ender.session.identifier_invalid">Moka ya Moka ya Moka ya Moka ya Moka ya Moka ya Moka.</text>
+  <text key="ender.session.storage_prefix_invalid">Moka ya setšho ya setšho ya setšho ya setšho ya setšho ya setšho ya setšho ya setšho ya setšho ya setšho.</text>
+  <text key="ender.session.storage_response_invalid">Moka ya mola ya mola ya mola ya mola ya mola ya mola ya mola ya mola ya mola.</text>
+  <text key="ender.session.update_requires_revision">Moka ya seso ya go go go go go go go go go go go go go.</text>
+</translations>

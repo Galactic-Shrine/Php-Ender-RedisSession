@@ -1,0 +1,5 @@
+ender.session.expired: "הפגישה הסתיימה."
+ender.session.identifier_invalid: "מזהה הפגישה הוא לא חוקי."
+ender.session.storage_prefix_invalid: "התצורה של אחסון הישיבה היא לא חוקית."
+ender.session.storage_response_invalid: "לא ניתן להשלים את פעולת האחסון."
+ender.session.update_requires_revision: "עדכון הפגישה דורש תיקון."

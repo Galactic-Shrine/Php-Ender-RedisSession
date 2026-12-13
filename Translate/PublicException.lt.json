@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "Sesijos laikas baigėsi.",
+  "ender.session.identifier_invalid": "Seanso vardas neteisingas.",
+  "ender.session.storage_prefix_invalid": "Seanso saugojimo konfigūracija yra netinkama.",
+  "ender.session.storage_response_invalid": "Seanso saugojimo operacijos atlikti nepavyko.",
+  "ender.session.update_requires_revision": "Noun, a list of items"
+}

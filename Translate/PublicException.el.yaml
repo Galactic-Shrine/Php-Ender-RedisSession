@@ -1,0 +1,5 @@
+ender.session.expired: "Η συνεδρία έληξε."
+ender.session.identifier_invalid: "Το αναγνωριστικό συνεδρίας δεν είναι έγκυρο."
+ender.session.storage_prefix_invalid: "Οι ρυθμίσεις αποθήκευσης συνεδρίας είναι άκυρες."
+ender.session.storage_response_invalid: "Η λειτουργία αποθήκευσης συνεδρίας δεν ήταν δυνατό να ολοκληρωθεί."
+ender.session.update_requires_revision: "Η ενημέρωση συνεδρίας απαιτεί αναθεώρηση."

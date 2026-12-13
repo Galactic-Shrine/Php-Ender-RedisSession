@@ -1,0 +1,5 @@
+ender.session.expired: "De sesje is ferneamd."
+ender.session.identifier_invalid: "De sesje identifikaasje is invalid."
+ender.session.storage_prefix_invalid: "De sesje-opslag konfiguraasje is invalid."
+ender.session.storage_response_invalid: "De seansje opslaasje operaasje waard noch ferfûn."
+ender.session.update_requires_revision: "De update fan de sesje krekt in revision."

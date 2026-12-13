@@ -1,0 +1,7 @@
+{
+  "ender.session.expired": "La sessió s’acabèt.",
+  "ender.session.identifier_invalid": "L'identificator de la session es invalida.",
+  "ender.session.storage_prefix_invalid": "La configuracion de l'emmagatzematge de la session es invalida.",
+  "ender.session.storage_response_invalid": "L'operacion d'emmagatzematge de la session es pas completada.",
+  "ender.session.update_requires_revision": "L'actualitat de la session requere una revisió."
+}
